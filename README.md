@@ -28,4 +28,4 @@ Thiết kế mạch đồng hồ số / bộ đếm số lớn xuất hình ản
 3. Kiểm tra `BTN0` (reset), `SW0` (tạm dừng/chạy tiếp) và `SW1` (đổi màu hiển thị).
 
 ## 5. Video demo kết quả và báo cáo 
-Xem video quay mô phỏng và thao tác thực tế tại liên kết Google Drive : .
+Xem video quay mô phỏng và thao tác thực tế tại liên kết Google Drive :https://drive.google.com/drive/folders/1qpBq_MBFEpY_lx1MFulGQmt-yOiUV5I7?usp=drive_link.
