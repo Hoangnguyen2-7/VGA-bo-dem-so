@@ -3,7 +3,7 @@
 Thiết kế mạch đồng hồ số / bộ đếm số lớn xuất hình ảnh chuẩn VGA `640x480@60Hz` bằng Verilog trên Xilinx Vivado cho board **Digilent Arty A7-35T** (`xc7a35ticsg324-1L`), tận dụng xung clock 100 MHz, nút nhấn `BTN0` (reset), công tắc `SW0` (`sw_pause`), `SW1` (`sw_color`) và ngõ ra Pmod VGA.
 
 ## 1. Liên kết nộp bài
-- **Video thực hành và báo cáo (Google Drive):** `(https://drive.google.com/drive/folders/1qpBq_MBFEpY_lx1MFulGQmt-yOiUV5I7?usp=drive_link)`
+- **Video thực hành và báo cáo (Google Drive):** `[https://drive.google.com/drive/folders/1qpBq_MBFEpY_lx1MFulGQmt-yOiUV5I7?usp=drive_link]`
 
 ## 2. Kiến trúc hệ thống
 - `vga_sync`: Tạo xung đồng bộ ngang/dọc (`hsync`, `vsync`), vùng hiển thị hợp lệ (`video_on`) và tọa độ điểm ảnh `(pixel_x, pixel_y)`.
